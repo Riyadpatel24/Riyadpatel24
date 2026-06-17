@@ -118,7 +118,7 @@ Portfolio:
 https://riyadpatel24.github.io/Portfolio/
 
 LinkedIn:
-(Add your LinkedIn URL here)
+https://www.linkedin.com/in/riya-patel-b00ab42bb/?trk=opento_nprofile_pfbanner
 
 ---
 
