@@ -1,35 +1,15 @@
-# Hi, I'm Riya Patel 👋
+# Riya Patel
 
-### Backend & Distributed Systems Engineer
+I build Python backends and explore how systems handle work that can't finish inside a single web request. My main project, WorkerGrid, puts that into practice with queues, background workers, and failure recovery.
 
-🚀 Building **WorkerGrid** — a distributed task processing system.
+[Portfolio](https://riyadpatel24.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/riya-patel-b00ab42bb/)
 
-### 💻 Tech Stack
+## Selected projects
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+| Project | What to look at |
+| --- | --- |
+| [WorkerGrid](https://github.com/Riyadpatel24/workergrid) | Follow a task from submission to a Redis-backed worker. The project covers retries, dead-letter handling, and worker monitoring. |
+| [DealFlow360](https://github.com/Riyadpatel24/dealflow360) | A sales operations prototype that routes quotations through role-based approvals, then connects the outcome to fulfillment and billing. |
+| [VoiceNotes Organizer](https://github.com/Riyadpatel24/voicenotes-organizer) | An AI prototype that transcribes audio and extracts tasks, decisions, and deadlines into structured notes. |
 
-### 🎯 Interests
-
-- Backend Engineering
-- Distributed Systems
-- System Design
-- Open Source
-
-### 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=Riyadpatel24&show_icons=true)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=Riyadpatel24)
-
-### 📫 Connect
-
-🌐 Portfolio: https://riyadpatel24.github.io/Portfolio/
-
-💼 LinkedIn: https://www.linkedin.com/in/riya-patel-b00ab42bb/
-
-> Building scalable systems, one project at a time.
+**Core stack:** Python, FastAPI, PostgreSQL, Redis, Docker.
